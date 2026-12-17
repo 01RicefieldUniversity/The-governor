@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>A Kormányzó</title>
+  <meta name="description" content="A Kormányzó: 3D országmenedzselő stratégiai játék Magyarország térképén.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='11' fill='%23c8102e'/%3E%3Crect y='11' width='32' height='10' fill='%23fff'/%3E%3Crect y='21' width='32' height='11' fill='%233f7f4f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three/three.module.min.js" } }</script>
+</head>
+<body>
+  <canvas id="gl"></canvas>
+  <div id="labels"></div>
+  <div id="paper"></div>
+
+  <header id="hud" class="hidden"></header>
+  <div id="mapctl" class="hidden"></div>
+  <aside id="panel-invest" class="panel left"></aside>
+  <aside id="panel-side" class="panel right"></aside>
+  <div id="info" class="hidden"></div>
+  <div id="popover" class="hidden"></div>
+  <div id="toolbar" class="hidden"></div>
+  <div id="toasts"></div>
+  <div id="tooltip" class="hidden"></div>
+
+  <div id="event" class="overlay hidden"></div>
+
+  <section id="screen-lang" class="screen"></section>
+  <section id="screen-intro" class="screen hidden"></section>
+  <section id="screen-welcome" class="screen hidden"></section>
+  <section id="screen-end" class="screen hidden"></section>
+
+  <noscript>JavaScript szükséges a játékhoz. / JavaScript is required to play.</noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
